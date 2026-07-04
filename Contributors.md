@@ -7,6 +7,8 @@
 - [Aaditya](https://github.com/Aadi_RE350)
 - [buptjrq](https://github.com/buptjrq)
   Sindy
+- [Animesh Mishra](https://github.com/animeshcodes07)
+- [Animesh Mishra](https://github.com/animeshcodes07)
 - [chillSort](https://github.com/soumayagarwal) #Contributor
 - [iiifk](https://github.com/iiifk)
 - [Legus](https://github.com/Legus-Yeung)
